@@ -1,0 +1,38 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Omkar",
+            "role": "Software Engineer",
+            "salary": 75000.5,
+            "joining_date": "2021-09-01",
+            "is_active": true,
+            "skills": [
+                "Python",
+                "SQL",
+                "Pandas"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Chippy",
+            "role": "QA Engineer",
+            "salary": 55000,
+            "joining_date": "2022-05-15",
+            "is_active": false,
+            "skills": [
+                "Manual Testing",
+                "Selenium"
+            ]
+        }
+    ],
+    "department": {
+        "name": "DERMS",
+        "location": "Pune",
+        "projects": [
+            "Catalog One",
+            "Forecasting",
+            "Gateway Adapter"
+        ]
+    }
+}
